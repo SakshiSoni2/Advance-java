@@ -7,6 +7,15 @@
 <title>Insert title here</title>
 </head>
 <body>
-<h1>hello</h1>
+
+<%@ include file="Header.jsp"%>
+	<div align="center">
+	
+		<h1>
+			Welcome to my web-site<%=user != null ? "(" + user.getFirstname() + ")" : ""%>
+		</h1>
+	</div>
+	<%@ include file="Footer.jsp"%>
+
 </body>
 </html>
